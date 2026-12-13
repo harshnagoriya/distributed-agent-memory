@@ -1,0 +1,30 @@
+[
+  [
+    "quarantine",
+    "r1",
+    "worker"
+  ],
+  [
+    "admit",
+    "p1",
+    "security"
+  ],
+  [
+    "admit",
+    "r2",
+    "verifier"
+  ],
+  [
+    "admit",
+    "s1",
+    "consolidator"
+  ],
+  [
+    "delete",
+    "r2",
+    [
+      "r2",
+      "s1"
+    ]
+  ]
+]

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+type: software
+title: "Distributed agent memory"
+message: "For the underlying survey, see paper/citation.bib. Include the commit hash when reporting a simulation."
+authors:
+  - family-names: Nagoriya
+    given-names: Harsh Sanjaykumar
+repository-code: "https://github.com/harshnagoriya/distributed-agent-memory"
